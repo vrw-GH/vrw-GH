@@ -1,6 +1,8 @@
-# [Full Stack App & Web Developer](https://vrw-gh.github.io/vrw-GH/ "View My Page")
+# Wright IT Works
 
 <div style="align: right; color: darkgreen; font: bold italic 1.2em/1 cursive; text-shadow: 2px 2px 2px 2px white; margin-bottom: 1rem;">🚀 ...pushing the limits of the digital world!</div>
+
+## [♦ IT Support ♦ Consultantation ♦ Web Services ♦ Website & Software Development](https://vrw-gh.github.io/vrw-GH/ "View My Page")
 
 [![Static Badge](https://raw.githubusercontent.com/vrw-GH/assets/main/svgs/whatsapp-me.svg)](https://wa.me/+4917646774278 "Whatsapp Me")&emsp;
 [![Static Badge](https://raw.githubusercontent.com/vrw-GH/assets/main/svgs/phone-me.svg)](tel:+4917646774278 "Call my mobile")&emsp;
@@ -30,22 +32,16 @@
         <img src="https://raw.githubusercontent.com/vrw-GH/assets/main/svgs/wordpress.svg" alt="WordPress" title="WordPress" height="50" />
         <img src="https://raw.githubusercontent.com/vrw-GH/assets/main/svgs/angular.svg" alt="Angular" title="Angular" height="50" />
         <img src="https://raw.githubusercontent.com/vrw-GH/assets/main/svgs/php.svg" alt="PHP" title="PHP8" height="50" />
-        <br>
-        <p style="padding-bottom: 0;">
-            Modus Operandi: &nbsp;<strong style="font-size: 2rem">P.&nbsp;E.&nbsp;R.&nbsp;N.</strong>
-            <br>
-            <i style="padding-top: 0;"><small>» » » soon to be a full Dragonrider</small></i>&nbsp;😉
-        </P>
+        <br>        
     </div>
-    <p style="margin: 5px 4rem 3rem; color:black">
-    <code>AI&nbsp;|&nbsp;Web3&nbsp;| Metaverse&nbsp;|&nbsp;Robots&nbsp;| Space |&nbsp;Gadgets&nbsp;...</code>
-    </p>
 </div>
 
 ---
 
-> **Currently engaged in Freelance Web Development**
->
+[<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_NetworkProtocolAndConfiguration.png?raw=true" alt="Badge-IBMSkillsBuild_NetworkProtocolAndConfiguration" width="50px" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_NetworkProtocolAndConfiguration.png?raw=true "Network Protocol And Configuration") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_SoftwareAndOperatingSystems.png?raw=true" alt="Badge-IBMSkillsBuild_HardwareComponentsAndTroubleshooting" width="50px" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_HardwareComponentsAndTroubleshooting.png?raw=true "Hardware Components And Troubleshooting") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_SoftwareAndOperatingSystems.png?raw=true" alt="Badge-IBMSkillsBuild_SoftwareAndOperatingSystems" width="50px" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_SoftwareAndOperatingSystems.png?raw=true "Software And Operating Systems") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_ITSecurityAndCompliance.png?raw=true" alt="Badge-IBMSkillsBuild_ITSecurityAndCompliance" width="50px" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_ITSecurityAndCompliance.png?raw=true "IT Security And Compliance") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_CloudComputingAndVirtualization.png?raw=true" alt="Badge-IBMSkillsBuild_CloudComputingAndVirtualization" width="50px" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_CloudComputingAndVirtualization.png?raw=true "Cloud Computing And Virtualization") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-TheLinuxFoundation_LFS101-IntroductionToLinux.png?raw=true" alt="Badge-TheLinuxFoundation_LFS101-IntroductionToLinux" width="50px" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-TheLinuxFoundation_LFS101-IntroductionToLinux.png?raw=true "LFS101 - Introduction To Linux")
+
+---
+
 >- Single Page Apps, Responsive Designs
 >- FrontEnd: Javascript/React◑, HTML5/CSS3◕, Vue◔, Bootstrap◔
 >- BackEnd: Node.js/Express◑, PHP◑, RESTful API (JSON)◔
@@ -54,9 +50,8 @@
 >- Additional Tech: Wordpress◕, AJAX◔, jQuery◔, Angular◔
 >- Other: Visual FoxPro◕
 >- Methodologies: Object Oriented Programming, Unified Modeling Language
->
-> **Additional Experience in:**
->
+
+
 >- Web/Email Hosting service provider
 >- Web maintenance (PHP/Wordpress/Apache)
 >- MS Windows, MS Office365
@@ -92,21 +87,12 @@
 
 ### More Sample Projects
 
-<button style="padding: 10px"><a href="https://vrw-gh.github.io/php-emailer/" target="_blank">PHP Emailer API</a></button>&nbsp; ∞ &nbsp;
-<button style="padding: 10px"><a href="https://vrw-gh.github.io/my-php-root/" target="_blank">My PHP Root</a></button>&nbsp; ∞ &nbsp;
-<button style="padding: 10px"><a href="https://vrw-gh.github.io/UOM/" target="_blank">University CourseWork</a></button>&nbsp; ∞ &nbsp;
-<button style="padding: 10px"><a href="https://vrw-gh.github.io/php-p2/" target="_blank">PHP-2 File Uploading</a></button>&nbsp; ∞ &nbsp;
-<button style="padding: 10px"><a href="https://vrw-gh.github.io/jfa-cms/" target="_blank">JFA Work (Excel365)</a></button>&nbsp; ∞ &nbsp;
+<button style="padding: 10px"><a href="https://vrw-gh.github.io/php-emailer/" target="_blank">PHP Emailer API</a></button>&nbsp; ♦ &nbsp;
+<button style="padding: 10px"><a href="https://vrw-gh.github.io/my-php-root/" target="_blank">My PHP Root</a></button>&nbsp; ♦ &nbsp;
+<button style="padding: 10px"><a href="https://vrw-gh.github.io/UOM/" target="_blank">University CourseWork</a></button>&nbsp; ♦ &nbsp;
+<button style="padding: 10px"><a href="https://vrw-gh.github.io/php-p2/" target="_blank">PHP-2 File Uploading</a></button>&nbsp; ♦ &nbsp;
+<button style="padding: 10px"><a href="https://vrw-gh.github.io/jfa-cms/" target="_blank">JFA Work (Excel365)</a></button>&nbsp; ♦ &nbsp;
 <button style="padding: 10px"><a href="https://vrw-gh.github.io/BOILERPLATES/" target="_blank">App Boilerplates</a></button>
-
----
-
-## ♦ Some Important Documents <small><small><i>("Downloads" available in page footer)</i></small></small>
-
-[<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/resume/victor-wright_cv.jpg?raw=true" alt="Resumè" width="250px" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/resume/victor-wright_cv.jpg?raw=true "Curriculum Vitae") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_WBS-RecommendationLetter.jpg?raw=true" alt="Recommendation Letter" width="250px" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_WBS-RecommendationLetter.jpg?raw=true "Letter of Recommendation") [<img src="https://github.com/vrw-GH/vrw-GH/raw/main/certificates/Victor-Wright_JFA-EmpCertificate.jpg?raw=true" alt="Employment Certificate" width="250px" height="auto">](https://github.com/vrw-GH/vrw-GH/raw/main/certificates/Victor-Wright_JFA-EmpCertificate.jpg?raw=true "JFA Employment Certificate")
-
-[<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_WBS-FullStackWeb%26AppDev.jpg?raw=true" alt="WBS Certificate" width="auto" height="200px">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_WBS-FullStackWeb%26AppDev.jpg?raw=true "Graduation Certificate - WBS Coding School, Berlin") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_IBMSkillsBuild-HarwareComponentsAndTroubleshooting.jpg?raw=true" alt="IBM-Support(Hardware)" width="auto" height="200px">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_IBMSkillsBuild-HarwareComponentsAndTroubleshooting.jpg?raw=true "Support Professional (Hardware) - IBM SkillsBuild") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_Credly-IBMSkillsBuild-CraftPrecisePromptsforAIModels.jpg?raw=true" alt="IBM-Crafting Precise Prompts for AI Models" width="auto" height="200px">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_Credly-IBMSkillsBuild-CraftPrecisePromptsforAIModels.jpg?raw=true "Crafting Precise Prompts for AI Models - IBM SkillsBuild") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_UOM-FrontEndWebDevelopment.jpg?raw=true" alt="Web Dev Certificate" width="auto" height="200px">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_UOM-FrontEndWebDevelopment.jpg?raw=true "Front End Web Dev (University of Moratuwa, Sri Lanka)") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_TutorialsPoint-FundementalsOfPHP.jpg?raw=true" alt="PHP Certificate" width="auto" height="200px">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_TutorialsPoint-FundementalsOfPHP.jpg?raw=true "Fundementals of PHP") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_W3Schools-C++.jpg?raw=true" alt="C++ Certificate" width="auto" height="200px">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_W3Schools-C++.jpg?raw=true "C++ Developer - W3 Schools") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_LinkedIn-TypeScript-EssentialTraining.jpg?raw=true" alt="TypeScript Certificate" width="auto" height="200px">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_LinkedIn-TypeScript-EssentialTraining.jpg?raw=true "TypeScript - LinkedIn Learning")
-<br>
 
 <b>Additional Certifications </b>:<br>
 • [Docker](https://github.com/vrw-GH/vrw-GH/raw/main/certificates/Victor-Wright_AlisonCertificate-Docker.jpg?raw=true)
