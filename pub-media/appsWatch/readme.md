@@ -1,6 +1,6 @@
 # AppsWatch
 
-<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/pub-media/repo-docs/appsWatch/Screenshot.png" alt="screenshot" width="47%"><img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/pub-media/repo-docs/appsWatch/Screenshot2.png" alt="screenshot" width="47%">
+<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/pub-media/appsWatch/Screenshot.png" alt="screenshot" width="47%"><img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/pub-media/appsWatch/Screenshot2.png" alt="screenshot" width="47%">
 
 Another Project by **Victor Wright** @ [WrightsDesk](https://www.wrightsdesk.com/apps/index.php "WD Apps List")
 

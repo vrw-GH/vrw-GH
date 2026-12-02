@@ -53,6 +53,7 @@
 [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_NetworkProtocolAndConfiguration.png?raw=true" alt="Badge-IBMSkillsBuild_NetworkProtocolAndConfiguration" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_NetworkProtocolAndConfiguration.png?raw=true "Network Protocol And Configuration") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_HardwareComponentsAndTroubleshooting.png?raw=true" alt="Badge-IBMSkillsBuild_HardwareComponentsAndTroubleshooting" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_HardwareComponentsAndTroubleshooting.png?raw=true "Hardware Components And Troubleshooting") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_SoftwareAndOperatingSystems.png?raw=true" alt="Badge-IBMSkillsBuild_SoftwareAndOperatingSystems" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_SoftwareAndOperatingSystems.png?raw=true "Software And Operating Systems") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_ITSecurityAndCompliance.png?raw=true" alt="Badge-IBMSkillsBuild_ITSecurityAndCompliance" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_ITSecurityAndCompliance.png?raw=true "IT Security And Compliance") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_CloudComputingAndVirtualization.png?raw=true" alt="Badge-IBMSkillsBuild_CloudComputingAndVirtualization" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_CloudComputingAndVirtualization.png?raw=true "Cloud Computing And Virtualization") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-TheLinuxFoundation_LFS101-IntroductionToLinux.png?raw=true" alt="Badge-TheLinuxFoundation_LFS101-IntroductionToLinux" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-TheLinuxFoundation_LFS101-IntroductionToLinux.png?raw=true "LFS101 - Introduction To Linux")
 
 </div>
+
 <div style="display: flex; flex-wrap: wrap; margin: 0 auto; text-align: center; justify-content: center;">
 
 [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_Alison_ITIL4-Foundation.jpg?raw=true" alt="ITIL-4" width="20%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_Alison_ITIL4-Foundation.jpg?raw=true "ITIL-4 Foundation")
@@ -99,8 +100,8 @@
 
 ## ♦ Some Highlighted Projects
 
-<button><a href="https://github.com/vrw-GH/vrw-GH/tree/main/pub-media/repo-docs/appsWatch#readme" target="_blank" title="AppsWatch (Electron app)">
-    <img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/pub-media/repo-docs/appsWatch/Screenshot.png" width=100 height=80></a></button>
+<button><a href="https://github.com/vrw-GH/vrw-GH/tree/main/pub-media/appsWatch#readme" target="_blank" title="AppsWatch (Electron app)">
+    <img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/pub-media/appsWatch/Screenshot.png" width=100 height=80></a></button>
 <button><a href="https://wrightsdesk.github.io/ignident/" target="_blank" title="Ignident (WP site)">
     <img src="https://raw.githubusercontent.com/vrw-GH/assets/main/repo-media/ignident/Screenshot.png" width=100 height=80></a></button>
 <button><a href="https://vrw-gh.github.io/drmuellers1969/" target="_blank" title="Dr. Muellers 1969">
