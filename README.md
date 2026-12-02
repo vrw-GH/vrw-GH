@@ -36,13 +36,13 @@
 
 ---
 
+<b>Certifications </b>:<br>
 [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_NetworkProtocolAndConfiguration.png?raw=true" alt="Badge-IBMSkillsBuild_NetworkProtocolAndConfiguration" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_NetworkProtocolAndConfiguration.png?raw=true "Network Protocol And Configuration") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_HardwareComponentsAndTroubleshooting.png?raw=true" alt="Badge-IBMSkillsBuild_HardwareComponentsAndTroubleshooting" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_HardwareComponentsAndTroubleshooting.png?raw=true "Hardware Components And Troubleshooting") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_SoftwareAndOperatingSystems.png?raw=true" alt="Badge-IBMSkillsBuild_SoftwareAndOperatingSystems" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_SoftwareAndOperatingSystems.png?raw=true "Software And Operating Systems") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_ITSecurityAndCompliance.png?raw=true" alt="Badge-IBMSkillsBuild_ITSecurityAndCompliance" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_ITSecurityAndCompliance.png?raw=true "IT Security And Compliance") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_CloudComputingAndVirtualization.png?raw=true" alt="Badge-IBMSkillsBuild_CloudComputingAndVirtualization" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_CloudComputingAndVirtualization.png?raw=true "Cloud Computing And Virtualization") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-TheLinuxFoundation_LFS101-IntroductionToLinux.png?raw=true" alt="Badge-TheLinuxFoundation_LFS101-IntroductionToLinux" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-TheLinuxFoundation_LFS101-IntroductionToLinux.png?raw=true "LFS101 - Introduction To Linux")
 
 [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_Alison_ITIL4-Foundation.jpg?raw=true" alt="ITIL-4" width="20%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_Alison_ITIL4-Foundation.jpg?raw=true "ITIL-4 Foundation")
-[<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_WBS_FullStackWeb&AppDev.jpg?raw=true" alt="Full-Stack Development" width="20%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_WBS_FullStackWeb&AppDev.jpg?raw=true "Full-Stack Development")
 [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_Alison_Intro-WindowsServerAdmin.jpg?raw=true" alt="Windows Server Admin" width="20%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_Alison_Intro-WindowsServerAdmin.jpg?raw=true "Windows Server Admin")
+[<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_WBS_FullStackWeb&AppDev.jpg?raw=true" alt="Full-Stack Development" width="20%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_WBS_FullStackWeb&AppDev.jpg?raw=true "Full-Stack Development")
 
-<b>Additional Certifications </b>:<br>
 [Docker](https://raw.githubusercontent.com/vrw-GH/vrw-GH/refs/heads/main/certificates/Victor-Wright_Alison_Docker.jpg?raw=true)
 • [CSS Media Queries](https://github.com/vrw-GH/vrw-GH/raw/main/certificates/Victor-Wright_LinkedIn_AdvancedCSSMediaQueries.jpg?raw=true)
 • [OOP](https://raw.githubusercontent.com/vrw-GH/vrw-GH/refs/heads/main/certificates/Victor-Wright_LinkedIn_ProgrammingFoundations-ObjectOrientedDesign.jpg?raw=true)
@@ -75,11 +75,11 @@
 - English writing/proofing
 - Graphics designing & artworks (CorelDraw/Photoshop/Canva)
 
-> ***I have also experience in upper management since 2001, as General Manager & IT Manager for a solar energy company in Sri Lanka***
+>> ***I have also experience in upper management since 2001, as General Manager & IT Manager for a solar energy company in Sri Lanka***
 
 ---
 
-## ♦ Some Highlighted Projects
+## ♦ Projects
 
 <button><a href="https://github.com/vrw-GH/vrw-GH/tree/main/pub-media/appsWatch#readme" target="_blank" title="AppsWatch (Electron app)">
     <img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/pub-media/appsWatch/Screenshot.png" width=100 height=80></a></button>
@@ -99,12 +99,10 @@
     <img src="https://raw.githubusercontent.com/vrw-GH/assets/main/repo-media/WD-home/Screenshot.png" width=100 height=80></a></button>
 <br>
 
-### More Sample Projects
-
-<button style="padding: 10px"><a href="https://vrw-gh.github.io/php-emailer/" target="_blank">PHP Emailer API</a></button>&nbsp; ♦ &nbsp;
-<button style="padding: 10px"><a href="https://vrw-gh.github.io/my-php-root/" target="_blank">My PHP Root</a></button>&nbsp; ♦ &nbsp;
-<button style="padding: 10px"><a href="https://vrw-gh.github.io/UOM/" target="_blank">University CourseWork</a></button>&nbsp; ♦ &nbsp;
-<button style="padding: 10px"><a href="https://github.com/vrw-GH/vrw-GH/tree/main/pub-media/repo-docs/jfa-pi-cms#readme" target="_blank">JFA Work (Excel365)</a></button>&nbsp; ♦ &nbsp;
+<button style="padding: 10px"><a href="https://vrw-gh.github.io/php-emailer/" target="_blank">PHP Emailer API</a></button>&nbsp;
+<button style="padding: 10px"><a href="https://vrw-gh.github.io/my-php-root/" target="_blank">My PHP Root</a></button>&nbsp;
+<button style="padding: 10px"><a href="https://vrw-gh.github.io/UOM/" target="_blank">University CourseWork</a></button>&nbsp;
+<button style="padding: 10px"><a href="https://github.com/vrw-GH/vrw-GH/tree/main/pub-media/repo-docs/jfa-pi-cms#readme" target="_blank">JFA Work (Excel365)</a></button>&nbsp;
 <button style="padding: 10px"><a href="https://vrw-gh.github.io/sharemyfood-backend/" target="_blank">ShareMyFood API</a></button>
 
 ---
