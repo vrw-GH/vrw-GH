@@ -1,7 +1,6 @@
 <div style="display: flex; flex-wrap: wrap; margin: 0 auto; text-align: center; justify-content: center;">
 
 # [<img src="https://raw.githubusercontent.com/vrw-GH/assets/main/logos/profile-vw-de.png?raw=true" alt="Wright IT Works" width="20%" height="auto">](https://raw.githubusercontent.com/vrw-GH/assets/main/logos/profile-vw-de.png?raw=true "Wright IT Works") Wright IT Works
-
 </div>
 
 <div style="display: flex; flex-wrap: wrap; margin: 0 auto; text-align: center; justify-content: center;">
@@ -75,25 +74,24 @@
 
 ---
 
->- Single Page Apps, Responsive Designs
->- FrontEnd: Javascript/React◑, HTML5/CSS3◕, Vue◔, Bootstrap◔
->- BackEnd: Node.js/Express◑, PHP◑, RESTful API (JSON)◔
->- Databases: MySQL/PostgreSQL◑, MongoDB◔
->- Other: Git/GitHub◑, Figma◔, Jira◔
->- Additional Tech: Wordpress◕, AJAX◔, jQuery◔, Angular◔
->- Other: Visual FoxPro◕
->- Methodologies: Object Oriented Programming, Unified Modeling Language
+- Single Page Apps, Responsive Designs
+- FrontEnd: Javascript/React◑, HTML5/CSS3◕, Vue◔, Bootstrap◔
+- BackEnd: Node.js/Express◑, PHP◑, RESTful API (JSON)◔
+- Databases: MySQL/PostgreSQL◑, MongoDB◔
+- Other: Git/GitHub◑, Figma◔, Jira◔
+- Additional Tech: Wordpress◕, AJAX◔, jQuery◔, Angular◔
+- Other: Visual FoxPro◕
+- Methodologies: Object Oriented Programming, Unified Modeling Language
 
+- Web/Email Hosting service provider
+- Web maintenance (PHP/Wordpress/Apache)
+- MS Windows, MS Office365
+- Advanced skills in MS-Excel (and many other softwares)
+- Setup, support and troubleshooting PC and Softwares
+- Hardware and LAN/WiFi installation, Router Configuration
+- English writing/proofing
+- Graphics designing & artworks (CorelDraw/Photoshop/Canva)
 
->- Web/Email Hosting service provider
->- Web maintenance (PHP/Wordpress/Apache)
->- MS Windows, MS Office365
->- Advanced skills in MS-Excel (and many other softwares)
->- Setup, support and troubleshooting PC and Softwares
->- Hardware and LAN/WiFi installation, Router Configuration
->- English writing/proofing
->- Graphics designing & artworks (CorelDraw/Photoshop/Canva)
->
 > ***I have also experience in upper management since 2001, as General Manager & IT Manager for a solar energy company in Sri Lanka***
 
 ---
