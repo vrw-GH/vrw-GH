@@ -64,6 +64,8 @@
 - Other: Visual FoxPro◕
 - Methodologies: Object Oriented Programming, Unified Modeling Language
 
+---
+
 - Web/Email Hosting service provider
 - Web maintenance (PHP/Wordpress/Apache)
 - MS Windows, MS Office365
