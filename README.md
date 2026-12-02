@@ -1,23 +1,12 @@
-<div style="display: flex; flex-wrap: wrap; margin: 0 auto; text-align: center; justify-content: center;">
-
 # [<img src="https://raw.githubusercontent.com/vrw-GH/assets/main/logos/profile-vw-de.png?raw=true" alt="Wright IT Works" width="20%" height="auto">](https://raw.githubusercontent.com/vrw-GH/assets/main/logos/profile-vw-de.png?raw=true "Wright IT Works") Wright IT Works
-</div>
-
-<div style="display: flex; flex-wrap: wrap; margin: 0 auto; text-align: center; justify-content: center;">
 
 ## ♦ IT Support ♦ Consultantation ♦ Web Services ♦ Website & Software Development
-
-</div>
-
-<div style="display: flex; flex-wrap: wrap; margin: 0 auto; text-align: center; justify-content: center;">
 
 [![Static Badge](https://raw.githubusercontent.com/vrw-GH/assets/main/svgs/whatsapp-me.svg)](https://wa.me/+4917646774278 "Whatsapp Me")&emsp;
 [![Static Badge](https://raw.githubusercontent.com/vrw-GH/assets/main/svgs/phone-me.svg)](tel:+4917646774278 "Call my mobile")&emsp;
 [![Static Badge](https://raw.githubusercontent.com/vrw-GH/assets/main/svgs/email-me.svg)](mailto:victor.wright@outlook.de "Click to Email")&emsp;
 [![Static Badge](https://raw.githubusercontent.com/vrw-GH/assets/main/svgs/linkedin-me.svg)](https://www.linkedin.com/in/victor-r-wright/ "Finde me on Linkedin")&emsp;
 [![Static Badge](https://raw.githubusercontent.com/vrw-GH/assets/main/svgs/website-me.svg)](https://www.wrightsdesk.com/ "visit the WrightsDesk Website")&emsp;
-
-</div>
 
 <div style="display: flex; flex-wrap: wrap; width: 85vw; max-width: 500px; margin: 0 auto; text-align: center; justify-content: center; background: linear-gradient(30deg,  #02500290 20%,#FF8826E1 40%, #41F841 80%); border-radius: 10px 10px 50% 50% / 10px 10px 100px 100px; color: darkgreen;">
     <div style="max-width: 450px; justify-content: center; padding: 10px;">
@@ -47,19 +36,11 @@
 
 ---
 
-<div style="display: flex; flex-wrap: wrap; margin: 0 auto; text-align: center; justify-content: center;">
-
 [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_NetworkProtocolAndConfiguration.png?raw=true" alt="Badge-IBMSkillsBuild_NetworkProtocolAndConfiguration" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_NetworkProtocolAndConfiguration.png?raw=true "Network Protocol And Configuration") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_HardwareComponentsAndTroubleshooting.png?raw=true" alt="Badge-IBMSkillsBuild_HardwareComponentsAndTroubleshooting" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_HardwareComponentsAndTroubleshooting.png?raw=true "Hardware Components And Troubleshooting") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_SoftwareAndOperatingSystems.png?raw=true" alt="Badge-IBMSkillsBuild_SoftwareAndOperatingSystems" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_SoftwareAndOperatingSystems.png?raw=true "Software And Operating Systems") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_ITSecurityAndCompliance.png?raw=true" alt="Badge-IBMSkillsBuild_ITSecurityAndCompliance" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_ITSecurityAndCompliance.png?raw=true "IT Security And Compliance") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_CloudComputingAndVirtualization.png?raw=true" alt="Badge-IBMSkillsBuild_CloudComputingAndVirtualization" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-IBMSkillsBuild_CloudComputingAndVirtualization.png?raw=true "Cloud Computing And Virtualization") [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-TheLinuxFoundation_LFS101-IntroductionToLinux.png?raw=true" alt="Badge-TheLinuxFoundation_LFS101-IntroductionToLinux" width="12%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Badge-TheLinuxFoundation_LFS101-IntroductionToLinux.png?raw=true "LFS101 - Introduction To Linux")
-
-</div>
-
-<div style="display: flex; flex-wrap: wrap; margin: 0 auto; text-align: center; justify-content: center;">
 
 [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_Alison_ITIL4-Foundation.jpg?raw=true" alt="ITIL-4" width="20%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_Alison_ITIL4-Foundation.jpg?raw=true "ITIL-4 Foundation")
 [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_WBS_FullStackWeb&AppDev.jpg?raw=true" alt="Full-Stack Development" width="20%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_WBS_FullStackWeb&AppDev.jpg?raw=true "Full-Stack Development")
 [<img src="https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_Alison_Intro-WindowsServerAdmin.jpg?raw=true" alt="Windows Server Admin" width="20%" height="auto">](https://raw.githubusercontent.com/vrw-GH/vrw-GH/main/certificates/Victor-Wright_Alison_Intro-WindowsServerAdmin.jpg?raw=true "Windows Server Admin")
-
-</div>
 
 <b>Additional Certifications </b>:<br>
 [Docker](https://raw.githubusercontent.com/vrw-GH/vrw-GH/refs/heads/main/certificates/Victor-Wright_Alison_Docker.jpg?raw=true)
